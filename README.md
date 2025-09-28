@@ -37,6 +37,4 @@ A simple and intuitive web-based application to help students organize their stu
 
 Feel free to fork the repository and submit pull requests for improvements or bug fixes.
 
-## License
 
-This project is open-source and available under the [MIT License](LICENSE).
